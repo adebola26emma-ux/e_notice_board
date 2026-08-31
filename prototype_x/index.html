@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>fellowship-clock-in</title>
-<link rel="stylesheet" href="clock-in.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -18,7 +19,7 @@
 
     <hr class="divider">
 
-    <div id="clockInView">
+    <div id="clockInView" class="hidden">
       <p class="current-time" id="currentTime">Current Time: --:--:-- --</p>
 
       <div class="qr-card">
@@ -34,14 +35,13 @@
     <div id="learningHoursView" class="hidden">
       <div class="learning-card">
         <p class="big-clock" id="bigClock">--:--:-- --</p>
-        <p class="next-note">Next clock out opens at 5:00 PM</p>
+        <p id="next-note"></p>
 
       </div>
     </div>
 
   </div>
 
-<script src="app.js"></script>
-
+<script type="module" src="app.js"></script>
 </body>
 </html>
