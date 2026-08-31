@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>fellowship-clock-in</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page">
+    <h1 class="title" id="pageTitle">Clock In</h1>
+      <section class="inspiration">
+        <div class="label">Daily Inspiration</div>
+        <p class="quote slide" id="quote"></p>
+        <div class="speaker" id="speaker"></div>
+      </section>
+
+    <hr class="divider">
+
+    <div id="clockInView" class="hidden">
+      <p class="current-time" id="currentTime">Current Time: --:--:-- --</p>
+
+      <div class="qr-card">
+        <div id="qrcode"></div>
+      </div>
+
+      <p class="refresh-note" id="refreshNote">Refreshes in 60 seconds</p>
+      <div class="progress-bar-wrap">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+    </div>
+
+    <div id="learningHoursView" class="hidden">
+      <div class="learning-card">
+        <p class="big-clock" id="bigClock">--:--:-- --</p>
+        <p id="next-note"></p>
+
+      </div>
+    </div>
+
+  </div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
