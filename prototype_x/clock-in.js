@@ -66,7 +66,7 @@ const quotes = [
 
 function changeQuote(){
     const x = quotes[Math.floor(Math.random() * quotes.length)];
-    [['quote', 'speaker'], ['quote2', 'speaker2']].forEach(([qId, sId]) => {
+    [['quote', 'speaker']].forEach(([qId, sId]) => {
         const q = document.getElementById(qId);
         const s = document.getElementById(sId);
         if (!q || !s) return;
@@ -141,7 +141,7 @@ function tick() {
         `Refreshes in ${secondsLeft} second${secondsLeft === 1 ? '' : 's'}`;
     document.getElementById('progressBar').style.width =
         `${(secondsLeft / REFRESH_SECONDS) * 100}%`;
-}
+} 
 
 updateClock();
 renderQR();
